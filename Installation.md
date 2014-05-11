@@ -18,8 +18,8 @@ The SharpDX nuget distribution is providing the following platforms:
 | `DirectX11_2-net40` | DirectX11.2 with .NET 4.0+ support for **Desktop** platform |
 | `DirectX11_2-winrt` | DirectX11.2 with .NET 4.0+ support for **AppStore** platform |
 | `DirectX11_2-wp81` | DirectX11.2 with .NET 4.0+ support for **Windows Phone Store** platform |
-| `DirectX11_1-wp8-ARM` | DirectX11.1 with .NET 4.0+ support for **Windows Phone Silverlight ARM ** platform |
-| `DirectX11_1-wp8-x86` | DirectX11.1 with .NET 4.0+ support for **Windows Phone Silverlight x86 ** platform |
+| `DirectX11_1-wp8-ARM` | DirectX11.1 with .NET 4.0+ support for **Windows Phone Silverlight ARM** platform |
+| `DirectX11_1-wp8-x86` | DirectX11.1 with .NET 4.0+ support for **Windows Phone Silverlight x86** platform |
 
 ### DirectX platforms
 - `DirectX11` can require the machine to have installed the [DirectX End-User Runtimes (June 2010)](http://www.microsoft.com/en-us/download/details.aspx?id=8109) (or the SDK). For example if you are going to use `SharpDX.D3DCompiler`.
