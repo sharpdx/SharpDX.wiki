@@ -2,7 +2,7 @@
 
 The recommended way to use SharpDX into a project is to use nuget. Simply browse the SharpDX component you want to using the menu [Manage Nuget Packages](http://docs.nuget.org/docs/start-here/managing-nuget-packages-using-the-dialog) and nuget will resolve all the assembly dependencies automatically: 
 
-[[Images\NugetPackages.jpg]]
+[[/Images/NugetPackages.jpg]]
 
 ## DirectX versions, .NET platform and Windows versions
 
