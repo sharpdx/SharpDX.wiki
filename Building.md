@@ -1,6 +1,6 @@
 *This is a preliminary page that explains how to build SharpDX, some scenarios are being covered, others might follow in the future.*
 
-## Secnario 1: Windows 8.1 x64, Visual Studio 2013 Update 2
+## Scenario 1: Windows 8.1 x64, Visual Studio 2013 Update 2
 
 You need the following dependencies:
 
