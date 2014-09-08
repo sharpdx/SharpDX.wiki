@@ -37,13 +37,14 @@ By default nuget packages are using signed versions of SharpDX assemblies based 
 The following table described which DirectX API is accessible on each platform:
 
 
-| DirectX API      |    Desktop     | 8.x App Store | 8.1 Phone Store| 8.0 Phone |
+| DirectX API      |    Desktop     | 8.1 App Store | 8.1 Phone Store| 8.0 Phone |
 |------------------|:--------------:|:-------------:|:--------------:|:---------:|
 |Direct3D9         |      Yes       |      -        |      -         |     -     |
 |Direct3D10        |      Yes       |      -        |      -         |     -     |
 |Direct3D11        |      Yes       |     Yes       |     Yes        |    Yes    |
 |Direct3D11.1      |      Yes       |     Yes       |     Yes        |    Yes    |
 |Direct3D11.2      |      Yes       |     Yes       |     Yes        |     -     |
+|D3DCompiler       |      Yes       |     Yes       |     Yes        |     -     |
 |Direct2D1         |      Yes       |     Yes       |     Yes        |     -     |
 |Direct2D1.1       |      Yes       |     Yes       |     Yes        |     -     |
 |DirectWrite       |      Yes       |     Yes       |     Yes        |     -     |
@@ -78,5 +79,3 @@ When using nuget packages, you can override the default behaviour of selecting t
 - Add description about runtime required (Things like `SharpDX.D3DCompiler` -> `d3dcompiler_43.dll`)
 - Add note about installing SharpDX.Toolkit.Game (and reload the project)
 - Add restriction note about Windows Phone Silverlight concerning DllImports
-
-
