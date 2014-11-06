@@ -29,4 +29,3 @@ The installation process succeeds with no warnings on such environment. If you e
 Step 3 : Build SharpDX
 
 Fork SharpDX (https://github.com/sharpdx/SharpDX), open the SharpDX.sln solution file and choose the configuration you wish to build (Net40, Win8, etc ...). Build the solution. The process will take a few minutes since it will generate code from the C++ headers. When building is successful, refer to the .\Bin folder for the produced DLLs.
-.
