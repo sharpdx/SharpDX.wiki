@@ -62,12 +62,6 @@ The following table described which DirectX API is accessible on each platform:
 |XAct3             |      Yes       |      -        |      -         |     -     |
 |WIC               |      Yes       |     Yes       |     Yes        |     -     |
 
-### Windows platforms
-- The **Desktop** platform: TODO
-- The **AppStore** platform: TODO
-- The **Windows Phone Store** platform: TODO
-- The **Windows Phone Silverlight** platform: TODO
-
 ### Advanced Configurations
 When using nuget packages, you can override the default behaviour of selecting the packages or from which location assemblies should be loaded, by simply adding a property to your project (or a global environment variable):
 
