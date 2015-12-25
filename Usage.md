@@ -2,7 +2,7 @@
 
 SharpDX is a low level wrapper for the DirectX API. The main source of documentation is available from [DirectX Graphics and Gaming](https://msdn.microsoft.com/en-us/library/windows/desktop/ee663274%28v=vs.85%29.aspx). Most of the resources available on internet are mostly for C++.
 
-If SharpDX is too low level for you, you should consider using a higher level engine/APIs like [Xenko](https://xenko.com), or [MonoGame](http://www.monogame.net/) or [Win2D](https://github.com/Microsoft/Win2D) (For Direct2D/DirectWrite/WIC APIs)
+> Note that if SharpDX is too low level for you, you should consider using a higher level engine/APIs like [Xenko](https://xenko.com), or [MonoGame](http://www.monogame.net/) or [Win2D](https://github.com/Microsoft/Win2D) (For Direct2D/DirectWrite/WIC APIs)
 
 ## COM, Dispose pattern and Finalizer
 
