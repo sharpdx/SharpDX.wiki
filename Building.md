@@ -1,3 +1,5 @@
+[**HOME**](Home) > [**Building**](Building)
+
 Starting with `3.0.0` release, SharpDX requires only to have the latest Visual Studio with updates installed (for `3.0.0`, the Windows SDK required is `10.0.10586.0`)
 
 The project contains two solutions:
